@@ -2,12 +2,6 @@
 
 A [Windhawk](https://windhawk.net) mod for Windows 11 that hides windows belonging to a Snap Group from Alt+Tab, so only the group itself is listed. When the group is broken, its windows show up again. The taskbar and Task View (Win+Tab) are untouched.
 
-## Install
-
-1. In Windhawk, click **Create a new mod**.
-2. Replace the editor contents with [`declutter-alt-tab.wh.cpp`](declutter-alt-tab.wh.cpp).
-3. Compile (Ctrl+B) and enable the mod.
-
 ## How it works
 
 - Alt+Tab builds its window list through `CVirtualDesktop::IsViewVisible`. While `XamlAltTabViewHost` is being created, the mod reports windows in a Snap Group as not visible. It asks Windows directly through `TaskGroupDataModel::TryFindGroupWithWindow`.
