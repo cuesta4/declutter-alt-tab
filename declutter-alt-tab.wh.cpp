@@ -1,10 +1,11 @@
 // ==WindhawkMod==
 // @id              declutter-alt-tab
 // @name            Declutter Alt+Tab
-// @description     Hides windows that belong to a Snap Group from Alt+Tab, so only the group itself is listed
+// @description     Alt+Tab lists Snap Groups without also listing the windows inside them
 // @version         1.0
 // @author          Arthur Cuesta
 // @github          https://github.com/cuesta4
+// @homepage        https://github.com/cuesta4/declutter-alt-tab
 // @include         explorer.exe
 // @architecture    x86-64
 // @compilerOptions -lruntimeobject
