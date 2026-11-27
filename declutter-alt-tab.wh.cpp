@@ -4,6 +4,7 @@
 // @description     Hides windows that belong to a Snap Group from Alt+Tab, so only the group itself is listed
 // @version         1.0
 // @author          Arthur Cuesta
+// @github          https://github.com/cuesta4
 // @include         explorer.exe
 // @architecture    x86-64
 // @compilerOptions -lruntimeobject
@@ -20,6 +21,8 @@ and breaks the group flow.
 With this mod, windows inside a Snap Group are not listed in Alt+Tab; only the
 group is. Once the group is broken, its windows are listed again. The taskbar
 and Task View (Win+Tab) are not affected.
+
+Tested on Windows 11 build 26200.
 */
 // ==/WindhawkModReadme==
 
@@ -85,11 +88,11 @@ bool IsInSnapGroup(HWND window) {
         model->Release();
     }
     statics->Release();
-    const bool grouped = group != nullptr;
-    if (group) {
-        group->Release();
+    if (!group) {
+        return false;
     }
-    return grouped;
+    group->Release();
+    return true;
 }
 
 HWND GetViewWindow(void* view) {
