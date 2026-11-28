@@ -1,7 +1,7 @@
 // ==WindhawkMod==
 // @id              declutter-alt-tab
 // @name            Declutter Alt+Tab
-// @description     Alt+Tab lists Snap Groups without also listing the windows inside them
+// @description     Hides windows inside Snap Groups from Alt+Tab
 // @version         1.0
 // @author          Arthur Cuesta
 // @github          https://github.com/cuesta4
